@@ -4,6 +4,7 @@ import { ContainerFilter } from '../components/products/ContainerFilter';
 import { prepareProducts } from '../helpers';
 import { useFilteredProducts } from '../hooks';
 import { Pagination } from '../components/shared/Pagination';
+// import { allCelulares } from '../data/initialData';
 
 export const CellPhonesPage = () => {
 	const [page, setPage] = useState(1);
@@ -19,6 +20,8 @@ export const CellPhonesPage = () => {
 	});
 
 	const preparedProducts = prepareProducts(products);
+	// const preparedProducts = prepareProducts(allCelulares);
+
 
 	return (
 		<>
